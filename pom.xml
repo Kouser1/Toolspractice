@@ -64,5 +64,8 @@
         </configuration>
       </plugin>
    
-</plugins></build></profile></profiles>
+</plugins>
+</build>
+</profile>
+</profiles>
 </project>
