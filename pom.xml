@@ -10,11 +10,7 @@
     <artifactId>selenium-java</artifactId>
     <version>4.34.0</version>
 </dependency>
-<dependency>
-    <groupId>org.seleniumhq.selenium</groupId>
-    <artifactId>selenium-java</artifactId>
-    <version>4.36.0</version>
-</dependency>
+
 <!-- https://mvnrepository.com/artifact/org.apache.poi/poi -->
 <dependency>
     <groupId>org.apache.poi</groupId>
@@ -41,18 +37,14 @@
     <scope>test</scope>
 </dependency>
 
-  	<dependency>
-  		<groupId>FireFlink</groupId>
-  		<artifactId>NinjaCrmFramework</artifactId>
-  		<version>0.0.1-SNAPSHOT</version>
-  	</dependency>
+  	
   </dependencies>
+  
   <profiles>
   <profile>
   <id>BE</id>
   <build>
   <plugins>
-  
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
@@ -63,9 +55,9 @@
           </suiteXmlFiles>
         </configuration>
       </plugin>
-   
 </plugins>
 </build>
 </profile>
 </profiles>
+
 </project>
